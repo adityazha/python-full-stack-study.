@@ -1,0 +1,26 @@
+{
+    "user001": {
+        "name": "aditya kumar zha",
+        "email": "aditya@gmail.com",
+        "mobile": "9876543210",
+        "password": "aditya123"
+    },
+    "user002": {
+        "name": "rajat jha",
+        "email": "rajat@gmail.com",
+        "mobile": "9096069720",
+        "password": "rajat123"
+    },
+    "user003": {
+        "name": "satyam chaudhary",
+        "email": "satamch23@gmail.com",
+        "mobile": "8624981784",
+        "password": "satyam123"
+    },
+    "user004": {
+        "name": "abhishek zha",
+        "email": "abhishekzha37@gmail.com",
+        "mobile": "9377402101",
+        "password": "abhishek005"
+    }
+}
